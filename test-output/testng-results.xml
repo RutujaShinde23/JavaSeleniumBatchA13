@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Admin is created successfully.....]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-01-19T13:48:38 IST" name="Default suite" finished-at="2026-01-19T13:49:33 IST" duration-ms="54995">
+    <groups>
+    </groups>
+    <test started-at="2026-01-19T13:48:38 IST" name="Default test" finished-at="2026-01-19T13:49:33 IST" duration-ms="54995">
+      <class name="adminModule.AdminAdd">
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:adminModule.AdminAdd@16d04d3d]" started-at="2026-01-19T13:48:38 IST" name="preCondition" finished-at="2026-01-19T13:48:49 IST" duration-ms="10587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method is-config="true" signature="login()[pri:0, instance:adminModule.AdminAdd@16d04d3d]" started-at="2026-01-19T13:48:49 IST" name="login" finished-at="2026-01-19T13:48:51 IST" duration-ms="2150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="addAdmin()[pri:0, instance:adminModule.AdminAdd@16d04d3d]" started-at="2026-01-19T13:48:51 IST" name="addAdmin" finished-at="2026-01-19T13:49:29 IST" duration-ms="37573" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Admin is created successfully.....]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addAdmin -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:adminModule.AdminAdd@16d04d3d]" started-at="2026-01-19T13:49:29 IST" name="logout" finished-at="2026-01-19T13:49:33 IST" duration-ms="4456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="postConditions()[pri:0, instance:adminModule.AdminAdd@16d04d3d]" started-at="2026-01-19T13:49:33 IST" name="postConditions" finished-at="2026-01-19T13:49:33 IST" duration-ms="198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postConditions -->
+      </class> <!-- adminModule.AdminAdd -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
